@@ -1,0 +1,18 @@
+{
+ "ejemplo": true,
+ "titulo": "Casa en venta, Col. Ejemplo, León, Gto.",
+ "direccion": "DATOS DE MUESTRA FICTICIOS - Calle Ejemplo 123, Col. Ejemplo, León, Guanajuato",
+ "fecha": "27 nov 2026",
+ "precio": 3200000,
+ "detalles": [["Tipo","Casa en fraccionamiento"],["Terreno","160 m2"],["Construcción","185 m2"],["Recámaras / baños","3 / 2.5"],["Estacionamientos","2"],["Antigüedad","6 años"],["Mantenimiento","$900 al mes"],["Precio por m2 construido","$17,297"]],
+ "categorias": [["Valor y comparables",72,25],["Potencial de renta",52,20],["Calidad de la colonia",76,20],["Potencial de inversión",61,20],["Condiciones de mercado",66,15]],
+ "score": 65.7, "grado": "B", "senal": "Observar: buen valor y zona, renta no cubre la mensualidad",
+ "resumen": ["Precio 6% por debajo de la mediana de 8 comparables ajustados.","La renta estimada ($16,000) cubre solo 61% de la mensualidad con 20% de enganche.","Zona con servicios completos; verificar presión de agua en visita.","Oferta sugerida: $3.0 a 3.1 millones (3 a 6% de descuento)."],
+ "comparables": [["Casa A, misma privada","$3,350,000","170","190","$17,632","41 días"],["Casa B, Col. vecina","$3,100,000","150","175","$17,714","73 días"],["Casa C, misma colonia","$3,480,000","160","200","$17,400","25 días"],["Casa D, misma colonia","$2,980,000","140","170","$17,529","90 días"],["Casa E, fracc. vecino","$3,250,000","165","185","$17,568","55 días"]],
+ "comparables_nota": "Mediana $17,568/m2 construido. Valor estimado $3.25 a 3.42 millones. Son precios de oferta, no de cierre.",
+ "renta_tabla": [["Renta bruta anual","$192,000"],["Vacancia (8%)","-$15,360"],["Gastos y predial","-$29,996"],["Ingreso neto anual","$146,644"],["Rendimiento bruto","6.0%"],["Cap rate","4.6%"],["Mensualidad (20 años, 10.8%)","$26,076"],["Flujo mensual con crédito","-$13,856"]],
+ "colonia_tabla": [["Seguridad","Incidencia media para la ciudad, caseta en el fraccionamiento","SESNSP municipal, vecinos"],["Servicios","Agua con tandeo reportado, fibra óptica disponible","Organismo operador, operadores"],["Movilidad","25 min al centro en hora pico","Google Maps"],["Equipamiento","3 escuelas, 1 clínica y plaza comercial a 2 km","SEP, DENUE"],["Riesgos","Sin zona inundable en atlas municipal","Atlas de riesgos"]],
+ "credito_tabla": [["Banco (tasa del día)","10.8%","$26,076","Verificar CAT"],["Infonavit","Según perfil","Según perfil","Requiere simulación oficial"]],
+ "banderas": ["Confirmar escritura, libertad de gravamen y predial al corriente antes de apartar.","Medir m2 reales contra escritura.","Verificar agua en visita (tandeo)."],
+ "pasos": ["Visitar de día y de noche y hablar con 2 vecinos.","Pedir documentos al vendedor y revisar con notario.","Ofertar $3.0 a 3.1 millones con apartado en notaría.","Simular crédito en 2 bancos y en Infonavit."]
+}
